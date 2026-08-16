@@ -1,0 +1,12 @@
+# Merge the "restoration" mapping below into the existing smf.pfcp section.
+# Values shown here are also the compiled defaults when this mapping is absent.
+smf:
+  pfcp:
+    restoration:
+      # Retransmissions after the first PFCP Session Establishment Request.
+      # 6 means 7 total transmissions: initial request plus 6 retransmissions.
+      max_retries: 6
+
+      # PFCP T1 interval in milliseconds for restoration transactions only.
+      # With max_retries=6 and t1=6000, the final timeout is at about 42000 ms.
+      t1: 6000
